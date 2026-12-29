@@ -7,7 +7,7 @@
     "studio": "remotion studio src/index.ts",
     "render": "remotion render src/index.ts SupabaseExplainer out/supabase-explained.mp4",
     "render:preview": "remotion render src/index.ts SupabaseExplainer out/supabase-preview.mp4 --props='{\"preview\":true}'",
-    "still": "remotion still src/index.ts SupabaseExplainer out/supabase-frame.png --frame=180",
+    "still": "remotion still src/index.ts SupabaseExplainer out/supabase-frame.png --frame=180 --props='{\"preview\":true}'",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
