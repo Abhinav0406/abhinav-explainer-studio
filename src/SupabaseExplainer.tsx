@@ -1,4 +1,5 @@
 import React from "react";
+import { ThreeScene } from "./ThreeScene";
 import {
   AbsoluteFill,
   Audio,
@@ -83,7 +84,7 @@ const Scene: React.FC<{ scene: typeof scenes[number] }> = ({ scene }) => {
         <div style={{ marginTop: 28 }}><Pill>{scene.tag}</Pill></div>
       </div>
       <div style={{ ...visual, width: "100%", display: "flex", justifyContent: "center", alignItems: "center", minHeight: 620 }}>
-        <Visual kind={scene.kind} frame={frame}/>
+        <ThreeScene kind={scene.kind} frame={frame}/>
       </div>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", color: C.muted, fontSize: 21, letterSpacing: 2 }}>
         <span>ABHINAV EXPLAINS</span><span>SUPABASE · {String(scenes.indexOf(scene) + 1).padStart(2, "0")}/08</span>
