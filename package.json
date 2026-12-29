@@ -1,0 +1,25 @@
+{
+  "name": "abhinav-explainer-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Code-first animated educational Reel studio",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts SupabaseExplainer out/supabase-explained.mp4",
+    "render:preview": "remotion render src/index.ts SupabaseExplainer out/supabase-preview.mp4 --props='{\"preview\":true}'",
+    "still": "remotion still src/index.ts SupabaseExplainer out/supabase-frame.png --frame=180",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.300",
+    "@remotion/google-fonts": "^4.0.300",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.300"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "typescript": "^5.7.3"
+  }
+}
